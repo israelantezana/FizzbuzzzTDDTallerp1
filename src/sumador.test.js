@@ -8,6 +8,10 @@ describe("Sumar", () => {
   it("fizzbuzz deberia devolver Fizz si es el numero 3", () => {
     expect(fizzbuzz(3)).toEqual("Fizz");
   });
+
+  it("fizzbuzz deberia devolver Buzz si es el numero multiplo de 5", () => {
+    expect(fizzbuzz(10)).toEqual("Buzz");
+  });
 });
 
 function fizzbuzz(n) {
